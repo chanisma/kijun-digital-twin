@@ -1,0 +1,34 @@
+{
+  "name": "smart-school-dashboard",
+  "version": "1.0.0",
+  "description": "Samsung SmartThings를 활용한 스마트 학교 전력 관리 대시보드",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.0.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "axios": "^1.6.0",
+    "styled-jsx": "^5.1.1"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "eslint-config-next": "14.0.0"
+  },
+  "keywords": [
+    "smartthings",
+    "smart-school",
+    "power-management",
+    "iot",
+    "dashboard",
+    "react",
+    "nextjs"
+  ],
+  "author": "Smart School Team",
+  "license": "MIT"
+}
